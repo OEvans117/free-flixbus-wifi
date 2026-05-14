@@ -1,5 +1,3 @@
-https://medium.com/p/6825946e1bbd
-
 Usage
 -----
     python flix.py                      # first run: interactive setup, then claim
